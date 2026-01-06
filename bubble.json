@@ -1,0 +1,37 @@
+{
+    "start_0c013192": {
+        "area": [
+            400,
+            765,
+            1520,
+            270
+        ]
+    },
+    "start_62ac1a7a": {
+        "area": [
+            400,
+            765,
+            1520,
+            270
+        ],
+        "properties": "top_left"
+    },
+    "start_88a7e15a": {
+        "area": [
+            400,
+            765,
+            1520,
+            270
+        ],
+        "properties": "top_left"
+    },
+    "start_b165778a": {
+        "area": [
+            400,
+            855,
+            1520,
+            180
+        ],
+        "properties": "top_left"
+    }
+}
